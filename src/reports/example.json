@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 2,
+  "isExample": true,
+  "client": {
+    "name": "Harbor Stone Masonry",
+    "site": "harborstonemasonry.com"
+  },
+  "plan": { "tier": "care" },
+  "months": [
+    {
+      "period": { "label": "November 2026", "month": "2026-11" },
+      "history": [
+        { "month": "2026-06", "visits": 410, "inquiries": 6 },
+        { "month": "2026-07", "visits": 448, "inquiries": 7 },
+        { "month": "2026-08", "visits": 492, "inquiries": 8 },
+        { "month": "2026-09", "visits": 515, "inquiries": 9 },
+        { "month": "2026-10", "visits": 539, "inquiries": 8 },
+        { "month": "2026-11", "visits": 614, "inquiries": 11 }
+      ],
+      "health": { "status": "clear" },
+      "done": [
+        { "date": "2026-11-04", "kind": "check", "tag": "form-test", "title": "Contact form test", "detail": "A test request reached your inbox." },
+        { "date": "2026-11-04", "kind": "check", "title": "Phone and computer check", "detail": "Every page looked right on both." },
+        { "date": "2026-11-07", "kind": "edit", "minutes": 15, "title": "Photo swap", "detail": "New retaining wall job on the Home page." },
+        { "date": "2026-11-12", "kind": "check", "title": "Domain and SSL check", "detail": "Domain renews Mar 14, 2027. Padlock active." },
+        { "date": "2026-11-18", "kind": "check", "tag": "form-test", "title": "Contact form test", "detail": "Tested from a phone. It arrived." },
+        { "date": "2026-11-21", "kind": "edit", "minutes": 20, "title": "Text update", "detail": "Added sealing and maintenance to Patios & Walkways." }
+      ],
+      "topPages": [
+        { "title": "Home", "path": "/", "views": 402 },
+        { "title": "Stone Patios & Walkways", "path": "/patios-walkways", "views": 188 },
+        { "title": "Retaining Walls", "path": "/retaining-walls", "views": 131 },
+        { "title": "Request a Quote", "path": "/request-a-quote", "views": 97 },
+        { "title": "About", "path": "/about", "views": 64 }
+      ],
+      "suggestion": {
+        "headline": "Add two recent patio photos before winter inquiries pick up.",
+        "body": "Patios & Walkways is your second most viewed page, and its newest photos are from spring.",
+        "minutes": 20
+      },
+      "sources": null
+    },
+    {
+      "period": { "label": "October 2026", "month": "2026-10" },
+      "history": [
+        { "month": "2026-05", "visits": 385, "inquiries": 5 },
+        { "month": "2026-06", "visits": 410, "inquiries": 6 },
+        { "month": "2026-07", "visits": 448, "inquiries": 7 },
+        { "month": "2026-08", "visits": 492, "inquiries": 8 },
+        { "month": "2026-09", "visits": 515, "inquiries": 9 },
+        { "month": "2026-10", "visits": 539, "inquiries": 8 }
+      ],
+      "health": { "status": "clear" },
+      "done": [
+        { "date": "2026-10-07", "kind": "check", "tag": "form-test", "title": "Contact form test", "detail": "A test request reached your inbox." },
+        { "date": "2026-10-07", "kind": "check", "title": "Phone and computer check", "detail": "Every page looked right on both." },
+        { "date": "2026-10-14", "kind": "edit", "minutes": 20, "title": "Home page photo", "detail": "Swapped the hero for the finished patio job." },
+        { "date": "2026-10-21", "kind": "check", "tag": "form-test", "title": "Contact form test", "detail": "Tested from a phone. It arrived." },
+        { "date": "2026-10-28", "kind": "edit", "minutes": 12, "title": "Hours update", "detail": "Posted fall hours on the contact page." }
+      ],
+      "topPages": [
+        { "title": "Home", "path": "/", "views": 351 },
+        { "title": "Stone Patios & Walkways", "path": "/patios-walkways", "views": 164 },
+        { "title": "Retaining Walls", "path": "/retaining-walls", "views": 118 },
+        { "title": "Request a Quote", "path": "/request-a-quote", "views": 84 },
+        { "title": "About", "path": "/about", "views": 52 }
+      ],
+      "suggestion": {
+        "headline": "This suggestion must not render.",
+        "body": "The card is removed even when the file includes a suggestion.",
+        "minutes": 15
+      },
+      "sources": null
+    }
+  ]
+}

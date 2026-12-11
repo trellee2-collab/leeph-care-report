@@ -1,0 +1,9 @@
+{
+  "name": "leeph-care-report",
+  "private": true,
+  "description": "Leeph Studio monthly care plan reports, published as a static site.",
+  "scripts": {
+    "test": "node --test test/report.test.js",
+    "build": "node scripts/build.js"
+  }
+}
