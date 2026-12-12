@@ -25,7 +25,7 @@
 html{background:var(--canvas);color:var(--ink);-webkit-text-size-adjust:100%}
 body{margin:0;font:400 15px/1.5 var(--font-sans);-webkit-font-smoothing:antialiased}
 button,a{font:inherit}
-.boot{padding:40px;color:var(--slate)}
+.boot{margin:0;padding:40px;color:var(--slate)}
 :focus-visible{outline:none;box-shadow:var(--focus);border-radius:var(--r-btn)}
 .num,.fig{font-variant-numeric:lining-nums proportional-nums} /* never tabular: Schibsted's tabular comma prints "1 ,200" */
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -39,9 +39,8 @@ svg.i{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .logo{display:inline-flex;align-items:center;min-height:var(--tap);flex:none}
 .logo img{display:block;height:34px;width:auto}
 .divider{width:1px;height:36px;background:var(--rule);flex:none}
-.client{min-height:52px}
 .client h1{margin:0;font:500 24px/1.1 var(--font-serif);letter-spacing:-.015em}
-.client p{margin:3px 0 0;font-size:13px;color:var(--slate);min-height:calc(1.5 * 13px)}
+.client p{margin:3px 0 0;font-size:13px;color:var(--slate)}
 .bar-actions{display:flex;align-items:center;gap:12px;flex:none}
 .badge{display:inline-flex;align-items:center;height:32px;padding:0 12px;border-radius:999px;background:var(--tint);color:var(--teal);font-size:13px;font-weight:600;white-space:nowrap}
 .month-select{appearance:none;-webkit-appearance:none;min-height:var(--tap);max-width:100%;padding:0 40px 0 14px;border:1px solid var(--line);border-radius:var(--r-btn);background:var(--card) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'><path d='M1 1.5 L6 6.5 L11 1.5' fill='none' stroke='%23086360' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/></svg>") no-repeat right 14px center;color:var(--ink);font:500 14px/1 var(--font-sans);font-variant-numeric:lining-nums proportional-nums;cursor:pointer}
@@ -98,7 +97,7 @@ main{padding-top:20px;padding-bottom:8px}
 .legend li{display:inline-flex;align-items:center;gap:6px}
 .sw-line{width:16px;height:3px;border-radius:2px;background:var(--teal)}
 .sw-bar{width:8px;height:12px;border-radius:2px;background:var(--bar-warm)}
-.chart{position:relative;margin-top:14px;min-height:334px}
+.chart{position:relative;margin-top:14px}
 .chart svg{display:block;width:100%;overflow:visible}
 .chart text{font-family:var(--font-sans);font-size:12px;fill:var(--slate)}
 .chart .v-now{fill:var(--teal);font-weight:600}
@@ -162,6 +161,12 @@ main{padding-top:20px;padding-bottom:8px}
 .links a:hover{text-decoration-color:currentColor}
 .foot .src{flex-basis:100%;font-size:12px;margin-top:-8px}
 .err{padding:80px 0}.err h1{font:500 36px/1.1 var(--font-serif);margin:8px 0 0}
+
+@media screen{
+  .client{min-height:52px}
+  .client p{min-height:calc(1.5 * 13px)}
+  .chart{min-height:334px}
+}
 
 /* Tablet (screen only, so print keeps the desktop grid) */
 @media screen and (max-width:900px){
