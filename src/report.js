@@ -921,7 +921,12 @@
       else params.delete("month");
       var next = "?" + params.toString();
       if (next !== location.search) history.replaceState(null, "", next);
-      renderReport(vm, { slug: slug, param: current.param });
+      var fontsWait = document.fonts
+        ? Promise.race([document.fonts.ready, new Promise(function (r) { setTimeout(r, 1500); })])
+        : Promise.resolve();
+      return fontsWait.then(function () {
+        renderReport(vm, { slug: slug, param: current.param });
+      });
     }).catch(function () {
       renderGate("error");
     });
