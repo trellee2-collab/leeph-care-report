@@ -172,3 +172,20 @@ test("chart line breaks at null visits", () => {
   assert.equal(model.segments.some((s) => s.some((p) => p.v === 220)), true);
   assert.equal(model.segments.some((s) => s.some((p) => p.v === 260)), true);
 });
+
+test("report view logo markup reserves width and height", () => {
+  const src = fs.readFileSync(path.join(root, "src/report.js"), "utf8");
+  const start = src.indexOf("function renderReport");
+  assert.ok(start > 0);
+  const end = src.indexOf("function chartRow", start);
+  const block = src.slice(start, end);
+  assert.match(block, /img\.width\s*=\s*138/);
+  assert.match(block, /img\.height\s*=\s*34/);
+});
+
+test("chart month hit targets are at least 48px wide at a 390px chart", () => {
+  const months = care.present(example, "2026-10").history.length;
+  assert.equal(months, 6);
+  const colW = care.chartHitColWidth(months, 390);
+  assert.ok(colW >= 48, "colW was " + colW);
+});

@@ -310,6 +310,11 @@
     return path;
   }
 
+  function chartHitColWidth(rowCount, chartWidth) {
+    chartWidth = Math.max(280, chartWidth || 640);
+    return rowCount ? chartWidth / rowCount : chartWidth;
+  }
+
   function chartModel(rows, periodMonth, width) {
     width = Math.max(280, width || 640);
     var plotH = 210, barH = 52, axisH = 26, padL = 36, padR = 16, padT = 18;
@@ -524,6 +529,8 @@
     var img = document.createElement("img");
     img.src = "./assets/leeph-lockup-horizontal-teal.svg";
     img.alt = "LS · Leeph Studio";
+    img.width = 138;
+    img.height = 34;
     logo.appendChild(img);
     id.appendChild(logo);
     id.appendChild(el("div", "divider"));
@@ -836,7 +843,7 @@
       svg.appendChild(ml);
     });
 
-    var colW = rows.length ? (model.width - model.padL) / rows.length : model.width;
+    var colW = chartHitColWidth(rows.length, model.width);
     rows.forEach(function (row, i) {
       var x = model.xAt(i);
       var g = svgEl("g", { class: "col" });
@@ -844,7 +851,7 @@
       g.appendChild(guide);
       var hit = svgEl("rect", {
         class: "hit",
-        x: x - colW / 2, y: 0, width: colW, height: model.height,
+        x: i * colW, y: 0, width: colW, height: model.height,
         tabindex: "0",
         role: "button",
         "aria-label": monthName(row.month, false) + " " + row.month.slice(0, 4) + ": " + fmtCount(row.visits) + " visits, " + fmtCount(row.inquiries) + " inquiries"
@@ -937,6 +944,7 @@
     pickMonth: pickMonth,
     present: present,
     chartModel: chartModel,
+    chartHitColWidth: chartHitColWidth,
     monotonePath: monotonePath,
     editStats: editStats,
     fmtCount: fmtCount,

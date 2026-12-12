@@ -39,8 +39,9 @@ svg.i{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .logo{display:inline-flex;align-items:center;min-height:var(--tap);flex:none}
 .logo img{display:block;height:34px;width:auto}
 .divider{width:1px;height:36px;background:var(--rule);flex:none}
+.client{min-height:52px}
 .client h1{margin:0;font:500 24px/1.1 var(--font-serif);letter-spacing:-.015em}
-.client p{margin:3px 0 0;font-size:13px;color:var(--slate)}
+.client p{margin:3px 0 0;font-size:13px;color:var(--slate);min-height:calc(1.5 * 13px)}
 .bar-actions{display:flex;align-items:center;gap:12px;flex:none}
 .badge{display:inline-flex;align-items:center;height:32px;padding:0 12px;border-radius:999px;background:var(--tint);color:var(--teal);font-size:13px;font-weight:600;white-space:nowrap}
 .month-select{appearance:none;-webkit-appearance:none;min-height:var(--tap);max-width:100%;padding:0 40px 0 14px;border:1px solid var(--line);border-radius:var(--r-btn);background:var(--card) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'><path d='M1 1.5 L6 6.5 L11 1.5' fill='none' stroke='%23086360' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/></svg>") no-repeat right 14px center;color:var(--ink);font:500 14px/1 var(--font-sans);font-variant-numeric:lining-nums proportional-nums;cursor:pointer}
@@ -97,7 +98,7 @@ main{padding-top:20px;padding-bottom:8px}
 .legend li{display:inline-flex;align-items:center;gap:6px}
 .sw-line{width:16px;height:3px;border-radius:2px;background:var(--teal)}
 .sw-bar{width:8px;height:12px;border-radius:2px;background:var(--bar-warm)}
-.chart{position:relative;margin-top:14px}
+.chart{position:relative;margin-top:14px;min-height:334px}
 .chart svg{display:block;width:100%;overflow:visible}
 .chart text{font-family:var(--font-sans);font-size:12px;fill:var(--slate)}
 .chart .v-now{fill:var(--teal);font-weight:600}
@@ -165,6 +166,7 @@ main{padding-top:20px;padding-bottom:8px}
 /* Tablet (screen only, so print keeps the desktop grid) */
 @media screen and (max-width:900px){
   :root{--pad:28px}
+  .topbar .shell{min-height:84px}
   .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}
   .charts,.lower{grid-template-columns:minmax(0,1fr)}
   .stack{grid-template-rows:auto}
@@ -172,11 +174,11 @@ main{padding-top:20px;padding-bottom:8px}
 /* Phone */
 @media screen and (max-width:640px){
   :root{--pad:20px;--gap:12px;--pad-card:16px;--t-fig:32px}
-  .topbar .shell{flex-wrap:wrap;min-height:0;padding-top:8px;padding-bottom:14px;gap:6px 12px}
+  .topbar .shell{flex-wrap:wrap;min-height:168px;padding-top:8px;padding-bottom:14px;gap:6px 12px}
   .id{display:contents}
   .logo img{height:28px}
   .divider{display:none}
-  .client{order:3;flex-basis:100%}
+  .client{order:3;flex-basis:100%;min-height:96px}
   .client h1{font-size:24px}
   .bar-actions{order:2;min-width:0;flex-wrap:wrap;justify-content:flex-end}
   .bar-actions .badge{display:none}
