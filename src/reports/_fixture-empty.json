@@ -1,0 +1,22 @@
+{
+ "schemaVersion": 2,
+ "isExample": false,
+ "client": {
+  "name": "Empty History Fixture"
+ },
+ "period": {
+  "label": "November 2026",
+  "month": "2026-11"
+ },
+ "plan": {
+  "tier": "care"
+ },
+ "history": [],
+ "health": {
+  "status": "unchecked"
+ },
+ "done": [],
+ "topPages": [],
+ "suggestion": null,
+ "sources": null
+}

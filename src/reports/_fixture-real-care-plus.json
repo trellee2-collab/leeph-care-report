@@ -1,0 +1,68 @@
+{
+ "schemaVersion": 2,
+ "isExample": false,
+ "client": {
+  "name": "Test Client Fixture",
+  "site": "example.test"
+ },
+ "period": {
+  "label": "October 2026",
+  "month": "2026-10"
+ },
+ "plan": {
+  "tier": "care-plus"
+ },
+ "history": [
+  {
+   "month": "2026-06",
+   "visits": 220,
+   "inquiries": 3
+  },
+  {
+   "month": "2026-07",
+   "visits": null,
+   "inquiries": 2
+  },
+  {
+   "month": "2026-08",
+   "visits": 260,
+   "inquiries": null
+  },
+  {
+   "month": "2026-09",
+   "visits": null,
+   "inquiries": 4
+  },
+  {
+   "month": "2026-10",
+   "visits": 241,
+   "inquiries": 4
+  }
+ ],
+ "health": {
+  "status": "attention",
+  "note": "Form test failed Oct 9. Fixed and retested Oct 10."
+ },
+ "done": [
+  {
+   "date": "2026-10-09",
+   "kind": "check",
+   "tag": "form-test",
+   "title": "Contact form test",
+   "detail": "The test did not arrive. We fixed the cause."
+  },
+  {
+   "date": "2026-10-15",
+   "kind": "edit",
+   "minutes": 190,
+   "title": "New services copy",
+   "detail": "Wrote copy for three services."
+  }
+ ],
+ "topPages": [],
+ "suggestion": null,
+ "sources": [
+  "Framer Analytics",
+  "your form inbox"
+ ]
+}
